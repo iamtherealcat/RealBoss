@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <ItemGroup>
+    <Filter Include="framework">
+      <UniqueIdentifier>{C36705C6-6C4C-52E7-A32E-F844D5E2C072}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\data">
+      <UniqueIdentifier>{D129E1EF-0FBA-5FA0-B3B1-26896ACD2F20}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\data\fonts">
+      <UniqueIdentifier>{DB5444C8-9536-53C1-98CD-8D146150F7EC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\headers">
+      <UniqueIdentifier>{F023BE02-A7D0-5633-B725-9F9785B75283}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\helpers">
+      <UniqueIdentifier>{9307147D-FC92-5D30-9607-5EA4BBA72D19}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\settings">
+      <UniqueIdentifier>{B92A5FD4-E59B-51C0-8F9A-499D0B8F1CC1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\tests">
+      <UniqueIdentifier>{BAE62D9D-AA56-5F94-89F1-E93BD28C5716}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\widgets">
+      <UniqueIdentifier>{174218D4-EF8E-546D-8C77-2C29DBDF46A2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty">
+      <UniqueIdentifier>{4F0D13F2-8C3A-534A-AF2D-F11DE6119DCD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty\imgui">
+      <UniqueIdentifier>{DFD596A2-C9AA-5426-87E6-423C1D57DE6B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\build.ps1" />
+    <None Include="data\fonts\FontAwesome-LICENSE.txt">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\fonts\Poppins-SemiBold.ttf">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\fonts\Poppins-Medium.ttf">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\fonts\Poppins-OFL.txt">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\fonts\Poppins-Regular.ttf">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="data\fonts\fa-solid-900.ttf">
+      <Filter>framework\data\fonts</Filter>
+    </None>
+    <None Include="settings\Project.props">
+      <Filter>framework\settings</Filter>
+    </None>
+    <None Include="..\thirdparty\imgui\LICENSE.txt">
+      <Filter>thirdparty\imgui</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="data\assets.rc">
+      <Filter>framework\data</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="gui.cpp">
+      <Filter>framework</Filter>
+    </ClCompile>
+    <ClCompile Include="helpers\render.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>framework</Filter>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_draw.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_dx11.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_win32.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_tables.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_widgets.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="headers\frost.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\material.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\render.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="headers\screen.hpp">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\camera.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="settings\layout.hpp">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="tests\replay.hpp">
+      <Filter>framework\tests</Filter>
+    </ClInclude>
+    <ClInclude Include="widgets\draw.hpp">
+      <Filter>framework\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imconfig.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imgui.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_dx11.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_win32.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imgui_internal.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imstb_rectpack.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imstb_textedit.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imstb_truetype.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
